@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_light"
+    tools:context=".MainActivity">
+
+    <!-- 标题 -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="日记助手"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/purple_700"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="32dp" />
+
+    <!-- 输入框 -->
+    <EditText
+        android:id="@+id/editTextDiary"
+        android:layout_width="0dp"
+        android:layout_height="200dp"
+        android:hint="写下今天的所见所想..."
+        android:background="@drawable/edittext_background"
+        android:gravity="top|start"
+        android:padding="16dp"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/tvTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_margin="16dp" />
+
+    <!-- 保存按钮 -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSave"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="保存日记"
+        android:backgroundTint="@color/purple_700"
+        android:textColor="@android:color/white"
+        app:cornerRadius="12dp"
+        app:layout_constraintTop_toBottomOf="@id/editTextDiary"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginTop="16dp" />
+
+    <!-- 查看日记按钮 -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnViewDiary"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="查看日记"
+        app:cornerRadius="12dp"
+        app:layout_constraintTop_toBottomOf="@id/btnSave"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginTop="12dp" />
+
+    <!-- 测试 AI 分析按钮 -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnTestAi"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="测试 AI 分析"
+        app:cornerRadius="12dp"
+        app:layout_constraintTop_toBottomOf="@id/btnViewDiary"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginTop="12dp" />
+
+    <!-- 拍照生成日记按钮 -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnPhotoDiary"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="拍照生成日记"
+        app:cornerRadius="12dp"
+        app:layout_constraintTop_toBottomOf="@id/btnTestAi"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginTop="12dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
